@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-70894317c4.ikantech.com/sitemap.xml

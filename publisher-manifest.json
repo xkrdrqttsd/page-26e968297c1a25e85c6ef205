@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "1b252802e8058fad3f292489",
+  "owner": "xkrdrqttsd",
+  "repo": "page-26e968297c1a25e85c6ef205",
+  "title": "海豚湾(Dolphin)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "26e968297c1a25e85c6ef205",
+      "a": "海豚湾(Dolphin)",
+      "b": "",
+      "entity": "海豚湾(Dolphin)",
+      "brand": "海豚湾(Dolphin)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "71b1f0f968823f2f0453146600d45349adb13abcff3663411b72049bab9c43b6",
+      "content": {
+        "keyword1": "海豚湾(Dolphin)",
+        "keyword2": "",
+        "primary_entity": "海豚湾(Dolphin)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "海豚湾(Dolphin)提供专业机场套餐与客户端。探索基础版、旗舰版及团队版，选择适合您的流量需求与设备数量。含稳定节点、流媒体解锁与企业级支持。",
+          "AI_DESCRIPTION": "海豚湾(Dolphin)提供专业机场套餐与客户端。探索基础版、旗舰版及团队版，选择适合您的流量需求与设备数量。含稳定节点、流媒体解锁与企业级支持。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n        :root {--wine: #9C2A2A;--ivory: #F8F5F0;--text: #222222}\n        * {margin:0;padding:0;box-sizing:border-box}\n        body {font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;line-height: 1.7;color: var(--text);background: #fff}\n        .hero {height: 100vh;min-height: 520px;background: linear-gradient(rgba(156,42,42,0.92), rgba(248,245,240,0.15)), var(--wine);display: flex;align-items: center;justify-content: center;text-align: center;position: relative;overflow: hidden}\n        .hero-content {max-width: 820px;padding: 0 20px;color: #fff}\n        .hero h1 {font-size: clamp(3.2rem, 8vw, 7.5rem);font-weight: 700;line-height: 0.85;margin-bottom: 12px;letter-spacing: -3px}\n        .hero p {font-size: 1.35rem;opacity: 0.95;font-weight: 400}\n        .main {max-width: 1080px;margin: 0 auto;padding: 60px 20px 120px}\n        h1 {font-size: 2.8rem;margin-bottom: 24px}\n        h2 {font-size: 2.1rem;margin: 60px 0 20px;color: var(--wine)}\n        h3 {font-size: 1.55rem;margin: 40px 0 16px}\n        .intro {font-size: 1.18rem;max-width: 780px;margin: 0 auto 70px;text-align: center}\n        .plans {display: flex;flex-wrap: wrap;gap: 32px;justify-content: center}\n        .plan-card {flex: 1 1 320px;max-width: 340px;background: var(--ivory);border: 3px solid var(--wine);border-radius: 12px;overflow: hidden;box-shadow: 0 10px 30px rgba(156,42,42,0.15);transition: transform 0.3s ease}\n        .plan-card:hover {transform: translateY(-8px)}\n        .plan-card.featured {border-width: 4px;position: relative}\n        .plan-card.featured::after {content: \"最推荐\";position: absolute;top: -12px;right: 24px;background: #9C2A2A;color: #fff;font-size: 0.82rem;padding: 4px 18px;border-radius: 9999px;font-weight: 600}\n        .left-bar {height: 100%;width: 18px;background: var(--wine);flex-shrink: 0}\n        .plan-content {padding: 32px 28px}\n        .plan-name {font-size: 1.75rem;font-weight: 700;margin-bottom: 8px;color: var(--wine)}\n        .plan-price {font-size: 2.1rem;font-weight: 700;margin-bottom: 4px}\n        .plan-annual {font-size: 0.95rem;color: #666;margin-bottom: 24px}\n        .features {list-style: none}\n        .features li {padding: 10px 0;border-bottom: 1px solid #eee;font-size: 1.02rem}\n        .features li:last-child {border-bottom: none}\n        .client-section {background: #f8f5f0;border-radius: 16px;padding: 60px 40px;margin: 80px 0}\n        .client-section h2 {color: #9C2A2A;text-align: center;margin-bottom: 32px}\n        .client-grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));gap: 24px}\n        .client-card {background: white;padding: 28px 24px;border-radius: 10px;box-shadow: 0 4px 15px rgba(0,0,0,0.06);text-align: center}\n        .client-card h3 {color: var(--wine);margin-bottom: 12px}\n        .faq {margin: 80px 0}\n        .faq-group {margin-bottom: 70px}\n        .faq-group h3 {color: var(--wine);margin-bottom: 28px;padding-bottom: 12px;border-bottom: 2px solid #eee}\n        details {margin-bottom: 18px;background: white;border-radius: 8px;overflow: hidden;box-shadow: 0 2px 8px rgba(0,0,0,0.04)}\n        summary {padding: 20px 24px;font-size: 1.18rem;font-weight: 600;cursor: pointer;list-style: none;background: #f8f5f0}\n        summary::-webkit-details-marker {display: none}\n        summary::before {content: \"Q\";margin-right: 10px;color: var(--wine)}\n        details[open] summary::before {content: \"A\"}\n        details p {padding: 0 24px 24px;font-size: 1.05rem}\n        .bottom-nav {position: fixed;bottom: 0;left: 0;right: 0;background: rgba(156,42,42,0.98);color: white;padding: 16px 0;display: flex;justify-content: space-around;font-size: 1rem;z-index: 100}\n        .bottom-nav a {color: white;text-decoration: none;font-weight: 500;white-space: nowrap}\n        .bottom-nav a:hover {text-decoration: underline}\n        @media (max-width: 640px) {\n            .hero h1 {font-size: 3.8rem}\n            .main {padding: 40px 16px 90px}\n            .bottom-nav {font-size: 0.95rem}\n        }\n    </style><section class=\"hero\">\n        <div class=\"hero-content\">\n            <h1>海豚湾(Dolphin)</h1>\n            <p>稳定网络 · 高速连接 · 无限畅享</p>\n        </div>\n    </section>\n\n    <main class=\"main\">\n        <h2>海豚湾(Dolphin) 机场服务</h2>\n        \n        <div class=\"intro\">\n            在网络加速领域不断探索的过程中，我注意到越来越多的用户希望找到既稳定又高效的连接方案。海豚湾(Dolphin) 正是基于多年经验打造的优质选择。它提供从基础到企业级的多种套餐，让您根据实际需求找到最优方案，同时客户端设计简洁易用，助您快速上手。\n        </div>\n\n        <h2>选择适合您的套餐</h2>\n        <div class=\"plans\">\n            \n            <div class=\"plan-card\">\n                <div class=\"left-bar\"></div>\n                <div class=\"plan-content\">\n                    <div class=\"plan-name\">基础版</div>\n                    <div class=\"plan-price\">¥15</div>\n                    <div class=\"plan-annual\">/月 · 按年付仅需 ¥150/年</div>\n                    <ul class=\"features\">\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                </div>\n            </div>\n\n            \n            <div class=\"plan-card featured\">\n                <div class=\"left-bar\"></div>\n                <div class=\"plan-content\">\n                    <div class=\"plan-name\">旗舰版</div>\n                    <div class=\"plan-price\">¥35</div>\n                    <div class=\"plan-annual\">/月 · 按年付仅需 ¥350/年</div>\n                    <ul class=\"features\">\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                </div>\n            </div>\n\n            \n            <div class=\"plan-card\">\n                <div class=\"left-bar\"></div>\n                <div class=\"plan-content\">\n                    <div class=\"plan-name\">团队版</div>\n                    <div class=\"plan-price\">¥85</div>\n                    <div class=\"plan-annual\">/月 · 按年付仅需 ¥850/年</div>\n                    <ul class=\"features\">\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"client-section\">\n            <h2>客户端下载与使用说明</h2>\n            <div class=\"client-grid\">\n                <div class=\"client-card\">\n                    <h3>Windows / macOS</h3>\n                    <p>轻量级客户端，一键安装即可连接节点。支持多协议，界面简洁，适合日常使用。</p>\n                </div>\n                <div class=\"client-card\">\n                    <h3>iOS / Android</h3>\n                    <p>移动端客户端提供稳定节点池，支持后台运行与流量统计。设备切换无缝。</p>\n                </div>\n                <div class=\"client-card\">\n                    <h3>通用客户端</h3>\n                    <p>跨平台统一客户端，内置节点管理与加速开关。所有设备均可通过同一账号登录。</p>\n                </div>\n            </div>\n            <p>客户端支持一键安装与自动更新，让您的网络连接始终保持最佳状态。</p>\n        </div>\n\n        <div class=\"faq\">\n            <h2>常见问题</h2>\n            \n            <div class=\"faq-group\">\n                <h3>套餐相关</h3>\n                <details>\n                    <summary>如何选择套餐？</summary>\n                    <p>基础版适合个人用户，预算有限且设备不多；旗舰版提供均衡体验与游戏加速，适合重度使用；团队版适合企业或多设备家庭，拥有专属节点与支持。</p>\n                </details>\n                <details>\n                    <summary>年付套餐能节省多少？</summary>\n                    <p>按年付仅需对应月份的 10 倍价格，大幅降低成本。年付用户可享受更高流量额度与优先支持。</p>\n                </details>\n            </div>\n\n            <div class=\"faq-group\">\n                <h3>客户端使用</h3>\n                <details>\n                    <summary>客户端如何连接节点？</summary>\n                    <p>下载客户端后，通过账号登录，选择节点一键连接。支持协议自动切换，连接速度更快。</p>\n                </details>\n                <details>\n                    <summary>多个设备同时在线如何管理？</summary>\n                    <p>旗舰版以上套餐支持多设备同时在线。登录后在设备管理页面可查看在线状态与断开连接。</p>\n                </details>\n            </div>\n\n            <div class=\"faq-group\">\n                <h3>技术支持</h3>\n                <details>\n                    <summary>遇到连接问题怎么办？</summary>\n                    <p>优先工单支持 7x24 响应，技术团队会尽快协助排查节点或优化路由。</p>\n                </details>\n                <details>\n                    <summary>流量用完后还能使用吗？</summary>\n                    <p>未用完的流量可滚动至下一周期。超量部分会限速，但不影响基本访问。</p>\n                </details>\n            </div>\n        </div>\n    </main>\n\n    <nav class=\"bottom-nav\">\n        <a href=\"#plans\">套餐</a>\n        <a href=\"#clients\">客户端</a>\n        <a href=\"#faq\">FAQ</a>\n    </nav>",
+          "hash": "445280b4a7928883723077efa762cb2302e2f2015eff44d7853a50e14435fb88",
+          "seo": {
+            "title": "海豚湾(Dolphin)官网｜海豚湾(Dolphin)机场套餐、客户端与使用说明",
+            "keywords": "海豚湾(Dolphin),海豚湾(Dolphin)官网,海豚湾(Dolphin)机场,海豚湾(Dolphin)机场官网,机场套餐,机场客户端,机场使用说明",
+            "description": "海豚湾(Dolphin)提供专业机场套餐与客户端。探索基础版、旗舰版及团队版，选择适合您的流量需求与设备数量。含稳定节点、流媒体解锁与企业级支持。"
+          },
+          "provider": "deepseek",
+          "model": "grok-4.6",
+          "design": {
+            "no": "4977",
+            "hero": "2 超大字号品牌名铺满首屏的海报式",
+            "palette": "8 酒红配象牙白",
+            "nav": "4 底部固定式文字导航",
+            "card": "4 左侧色条标记",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "4 专栏作者式叙述",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ikantech.com",
+    "host": "p-70894317c4.ikantech.com",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "7b4799200e4ae2b72cd47a82bca34f0cd292d16a4e437703952008eaa11aed41",
+    "sitemap.xml": "6e79e2de3bfc3502df98344abadc91160af898e4b722dead4ff7e8b23c576cd1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "55ecce11625828078a038889fb9d5e7121ba5aa3c6333f01ca9e401224cea5ea",
+    "robots.txt": "d0d84becb681b48c41b27d71c88c19b2600383a06dbe08accf796a7e039b2063",
+    "e0290e37c578374ec9a6187d8adcc960.txt": "8d336b7c81801912b6d9e5b004e5345f87e9655d75cc9342c2ed90fec7a9a8b7"
+  },
+  "revision": "84634328bac6c5f28d885213d4a277965b5dcfcddae8fea05ea2c282f1ed3938"
+}
